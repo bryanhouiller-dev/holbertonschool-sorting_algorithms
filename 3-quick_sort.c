@@ -11,7 +11,7 @@ static void swap_ints(int *array, size_t size, int a, int b)
 {
 	int tmp;
 
-	if (a == b)
+	if (a == b || array[a] == array[b])
 		return;
 
 	tmp = array[a];
